@@ -40,7 +40,7 @@ Project | Merged
 
 **IBM System x3650 M4** <br> `2× Xeon E5-2690 (16C/32T)` · `2U`
 
-**Dell PowerEdge R730xd** <br> `the new one` · `2U`
+**Dell PowerEdge R730xd** <br> `the new one` · `24× 2.5" bays` · `2U`
 
 **MacBook Pro** <br> `M2 Pro`
 

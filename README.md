@@ -1,0 +1,50 @@
+<p align="center">
+  <a href="https://limitlezz.tech"><img src="assets/banner.png" width="100%" alt="LIMITLEZZ. Limitless in life." /></a>
+</p>
+
+Live video software, handheld builds and a 1984 Porsche 944. From Mississauga, Ontario.
+
+[limitlezz.tech](https://limitlezz.tech) · [Instagram](https://www.instagram.com/its_limitlezz/) · [YouTube](https://www.youtube.com/@Its_limitlezz) · [TikTok](https://www.tiktok.com/@itslimitlezz)
+
+<details open>
+<summary><b>Building</b></summary>
+<br>
+
+Project | What it does
+--- | ---
+[Relay Pro](https://github.com/ItsLimitlezz/Relay-Pro) | Stream to Twitch, YouTube, Kick and more at once, from your own server
+[CTD OBS](https://github.com/ItsLimitlezz/ctd-obs) | OBS Studio fork with a vertical canvas, failover and SRT cameras built in
+[PulseDeck](https://github.com/ItsLimitlezz/PulseDeck) | Club visuals for the Mac that follow whatever is playing
+[T3 Code for handhelds](https://github.com/ItsLimitlezz/t3code-Game) | Run your coding agents from a ROG Ally or a Steam Deck, controller only
+[LimitlezzOS](https://github.com/ItsLimitlezz/LimitlezzOS) | Pocket radio messenger: Meshtastic and MeshCore in one inbox
+[944 Hub](https://github.com/ItsLimitlezz/944-Hub) | Open repair manual for the Porsche 944
+</details>
+
+<details open>
+<summary><b>Fixing other people's projects</b></summary>
+<br>
+
+Project | Merged
+--- | ---
+[pyenv](https://github.com/pyenv/pyenv) <br> ![stars](https://img.shields.io/github/stars/pyenv/pyenv?style=flat-square&label=stars&color=39E7FF&labelColor=0B0C0E) | New versions of every kind of Python get found, checked and proposed automatically ([#3758](https://github.com/pyenv/pyenv/pull/3758)), MicroPython ([#3754](https://github.com/pyenv/pyenv/pull/3754)) and Jython ([#3757](https://github.com/pyenv/pyenv/pull/3757)) included
+[KivyMD](https://github.com/kivymd/KivyMD) <br> ![stars](https://img.shields.io/github/stars/kivymd/KivyMD?style=flat-square&label=stars&color=39E7FF&labelColor=0B0C0E) | Works without the Cairo graphics library ([#1929](https://github.com/kivymd/KivyMD/pull/1929)), picture shapes show up in any order ([#1925](https://github.com/kivymd/KivyMD/pull/1925))
+[materialshapes-python](https://github.com/T-Dynamos/materialshapes-python) | Two new ways to draw the shapes, picked automatically ([#2](https://github.com/T-Dynamos/materialshapes-python/pull/2), [#3](https://github.com/T-Dynamos/materialshapes-python/pull/3))
+[materialyoucolor-python](https://github.com/T-Dynamos/materialyoucolor-python) | Theme module loads again, colours match Google's ([#32](https://github.com/T-Dynamos/materialyoucolor-python/pull/32))
+</details>
+
+<details open>
+<summary><b>My setup</b></summary>
+<br>
+
+<img src="assets/setup.jpg" width="100%" alt="Two rack servers stacked on a cyan stand with an open MacBook Pro on top, and a white ROG Ally next to them" />
+
+**IBM System x3650 M4** <br> `2× Xeon E5-2690 (16C/32T)` · `2U`
+
+**Dell PowerEdge R730xd** <br> `the new one` · `2U`
+
+**MacBook Pro** <br> `M2 Pro`
+
+**ROG Ally** <br> `Ryzen Z1 Extreme` · `16 GB RAM` · `512 GB` · `7" 1080p 120 Hz`
+
+<sub>The picture is a 3D render. The screens are real: PulseDeck on the Mac, T3 Code on the Ally.</sub>
+</details>

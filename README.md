@@ -4,7 +4,7 @@
 
 Live video software, handheld builds and a 1984 Porsche 944. From Mississauga, Ontario.
 
-[limitlezz.tech](https://limitlezz.tech) · [Instagram](https://www.instagram.com/its_limitlezz/) · [YouTube](https://www.youtube.com/@Its_limitlezz) · [TikTok](https://www.tiktok.com/@itslimitlezz)
+[limitlezz.tech](https://limitlezz.tech) · [Instagram](https://www.instagram.com/its_limitlezz/) · [YouTube](https://www.youtube.com/@Its_limitlezz) · [TikTok](https://www.tiktok.com/@itslimitlezz) · [Donate](https://paypal.me/CinetechDigital)
 
 <details open>
 <summary><b>Building</b></summary>
@@ -37,6 +37,17 @@ Project | Merged
 [findpython](https://github.com/frostming/findpython) | Finds your Pythons for PDM and Poetry. On Windows it no longer hangs when several programs search at the same time ([#48](https://github.com/frostming/findpython/pull/48)) or crashes on a file it can't read ([#49](https://github.com/frostming/findpython/pull/49))
 [materialshapes-python](https://github.com/T-Dynamos/materialshapes-python) | Two new ways to draw the shapes, picked automatically ([#2](https://github.com/T-Dynamos/materialshapes-python/pull/2), [#3](https://github.com/T-Dynamos/materialshapes-python/pull/3)). Animations draw up to 4 times faster and no longer jump back to an old shape ([#4](https://github.com/T-Dynamos/materialshapes-python/pull/4)), shapes are built only when they're used ([#5](https://github.com/T-Dynamos/materialshapes-python/pull/5)) and prepared twice as fast ([#6](https://github.com/T-Dynamos/materialshapes-python/pull/6))
 [materialyoucolor-python](https://github.com/T-Dynamos/materialyoucolor-python) | Themes build up to 17 times faster ([#34](https://github.com/T-Dynamos/materialyoucolor-python/pull/34)), switching them 2 to 3 times faster again ([#35](https://github.com/T-Dynamos/materialyoucolor-python/pull/35)), packages for Android and ARM Linux ([#33](https://github.com/T-Dynamos/materialyoucolor-python/pull/33)), colours match Google's ([#32](https://github.com/T-Dynamos/materialyoucolor-python/pull/32))
+</details>
+
+<details open>
+<summary><b>Donate</b></summary>
+<br>
+
+If something here helped you, you can send a donation:
+
+[![Donate with PayPal](https://img.shields.io/badge/PayPal-Donate-39E7FF?style=for-the-badge&labelColor=0B0C0E&logo=paypal&logoColor=white)](https://paypal.me/CinetechDigital)
+
+From Canada, an e-Transfer to `info@cinetech.digital` works too. Both go to CineTech Digital, my software brand.
 </details>
 
 <details open>

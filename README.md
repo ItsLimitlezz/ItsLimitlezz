@@ -65,9 +65,7 @@ From Canada, an e-Transfer to `info@cinetech.digital` works too. Both go to Cine
 
 <img src="assets/setup.jpg" width="100%" alt="Two rack servers stacked on a cyan stand with an open MacBook Pro on top, and a white ROG Ally next to them" />
 
-**IBM System x3650 M4** <br> `2× Xeon E5-2690 (16C/32T)` · `2U`
-
-**Dell PowerEdge R730xd** <br> `the new one` · `24× 2.5" bays` · `2U`
+**Dell PowerEdge R730xd** <br> `24× 2.5" bays` · `2U`
 
 **MacBook Pro** <br> `M2 Pro`
 

@@ -63,7 +63,7 @@ From Canada, an e-Transfer to `info@cinetech.digital` works too. Both go to Cine
 <summary><b>My setup</b></summary>
 <br>
 
-<img src="assets/setup.jpg" width="100%" alt="Two rack servers stacked on a cyan stand with an open MacBook Pro on top, and a white ROG Ally next to them" />
+<img src="assets/setup.jpg" width="100%" alt="A rack server on a cyan stand with an open MacBook Pro on top, and a white ROG Ally next to it" />
 
 **Dell PowerEdge R730xd** <br> `24× 2.5" bays` · `2U`
 
